@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a2d66"/>
+      <stop offset="1" stop-color="#070e24"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#ffe7a1"/>
+      <stop offset="0.55" stop-color="#f5c451"/>
+      <stop offset="1" stop-color="#d9961f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#f5c451" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f5c451" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="246" r="200" fill="url(#glow)"/>
+  <!-- beyin yarım daireleri -->
+  <path d="M150 300c-40-8-58-52-34-86-14-36 16-74 52-68 10-36 58-48 84-22" fill="none" stroke="#7f9cff" stroke-opacity="0.55" stroke-width="18" stroke-linecap="round"/>
+  <path d="M362 300c40-8 58-52 34-86 14-36-16-74-52-68-10-36-58-48-84-22" fill="none" stroke="#7f9cff" stroke-opacity="0.55" stroke-width="18" stroke-linecap="round"/>
+  <!-- altın şimşek -->
+  <path d="M286 92 178 280h74l-30 140 118-196h-76l22-132z" fill="url(#gold)" stroke="#fff3c9" stroke-width="6" stroke-linejoin="round"/>
+</svg>

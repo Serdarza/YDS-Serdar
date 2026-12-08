@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YDS Serdar — Görsel Hafıza ile YDS 1000 Kelime</title>
+  <meta name="description" content="YDS'de en çok çıkan 1000 kelimeyi görsel çağrışımlar, aralıklı tekrar ve YDS tarzı sınavlarla öğren.">
+  <meta name="theme-color" content="#0b1530">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="YDS Serdar">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">İçeriğe atla</a>
+  <div class="app" id="app">
+    <header class="topbar">
+      <a class="brand" href="#/home" aria-label="YDS Serdar ana sayfa">
+        <img src="assets/icons/icon.svg" alt="" width="34" height="34">
+        <span class="brand-text">
+          <strong>YDS Serdar</strong>
+          <small>Görsel Hafıza ile YDS 1000 Kelime</small>
+        </span>
+      </a>
+      <div class="topbar-stats" aria-label="Seri ve XP">
+        <span class="pill" id="streakPill" title="Günlük seri">🔥 <b>0</b></span>
+        <span class="pill" id="xpPill" title="Toplam XP">✨ <b>0</b></span>
+      </div>
+    </header>
+
+    <main id="view" class="view" tabindex="-1" aria-live="polite">
+      <div class="loading" role="status"><span class="spinner" aria-hidden="true"></span> Yükleniyor…</div>
+    </main>
+
+    <nav class="tabbar" aria-label="Ana menü">
+      <a href="#/home" data-tab="home"><span class="ti" aria-hidden="true">🏠</span><span>Ana Sayfa</span></a>
+      <a href="#/cards" data-tab="cards"><span class="ti" aria-hidden="true">🃏</span><span>Kartlar</span></a>
+      <a href="#/quiz" data-tab="quiz"><span class="ti" aria-hidden="true">📝</span><span>Sınav</span></a>
+      <a href="#/profile" data-tab="profile"><span class="ti" aria-hidden="true">👤</span><span>Profil</span></a>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="modalCancel">Vazgeç</button>
+        <button type="button" class="btn danger" id="modalOk">Onayla</button>
+      </div>
+    </div>
+  </div>
+
+  <noscript><p class="noscript">YDS Serdar'ı kullanmak için JavaScript'i açın.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
