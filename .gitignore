@@ -1,0 +1,14 @@
+# Telif: kaynak PDF public repoya yüklenmez
+1000.pdf
+*.pdf
+
+# Görsel üretimi ara çıktıları
+assets/images/original/
+scripts/progress.json
+
+# Gizli anahtarlar
+.env
+
+# Python
+__pycache__/
+*.pyc
