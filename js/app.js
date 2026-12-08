@@ -3,7 +3,7 @@ import * as store from './storage.js';
 import * as speech from './speech.js';
 import { renderQuiz } from './quiz.js';
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 const view = document.getElementById('view');
 const PACK_SIZE = 50;
 const TOTAL_PACKS = 20;
@@ -25,14 +25,35 @@ function media(w, { showHook = false, hideHook = false, eager = false } = {}) {
   if (hasImage(w)) {
     return `<div class="media">${badge}<img src="${esc(w.image)}" alt="${esc(w.word)} için hafıza görseli: ${esc(w.mnemonicHook)}" width="800" height="450" decoding="async" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'}></div>`;
   }
-  return `<div class="media">${badge}<div class="fallback" role="img" aria-label="${esc(w.word)} hafıza kartı">
-      <span class="fe" aria-hidden="true">${w.emoji}</span>
-      ${hideHook || showHook ? '' : `<span class="fh hidden">${esc(w.mnemonicHook)}</span>`}
-    </div></div>`;
+  return `<div class="media">${rebus(w, { reveal: showHook && !hideHook })}</div>`;
+}
+
+const segmenter = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('tr', { granularity: 'grapheme' }) : null;
+const graphemes = (s) => (segmenter ? [...segmenter.segment(s)].length : Array.from(s).length);
+
+/** Görsel yokken: çağrışım nesnesi ➜ anlam, aynı sahnede (rebus kart) */
+function rebus(w, { reveal = false } = {}) {
+  const r = w.rebus || { hook: w.emoji, meaning: '', scene: '', cue: '' };
+  const label = reveal ? `${w.mnemonicHook} çağrışımı: ${r.cue}` : `${w.word} için hafıza sahnesi`;
+  const n = graphemes(r.meaning || w.emoji);
+  return `<div class="rebus ${reveal ? 'on' : ''} rb-n${Math.min(n, 3)}" role="img" aria-label="${esc(label)}">
+    ${r.scene ? `<span class="rb-scene" aria-hidden="true">${r.scene}</span>` : ''}
+    <div class="rb-stage" aria-hidden="true">
+      <figure class="rb-item rb-hook">
+        <div class="rb-disc"><span class="rb-e">${r.hook}</span></div>
+        <figcaption>${reveal ? esc(w.mnemonicHook) : '?'}</figcaption>
+      </figure>
+      <span class="rb-arrow"><i></i><i></i><i></i></span>
+      <figure class="rb-item rb-mean">
+        <div class="rb-disc"><span class="rb-e">${r.meaning || w.emoji}</span></div>
+        <figcaption>${reveal ? esc(r.cue) : '?'}</figcaption>
+      </figure>
+    </div>
+  </div>`;
 }
 function thumb(w) {
   return `<span class="thumb" style="--accent:${w.accentColor}">${
-    hasImage(w) ? `<img src="${esc(w.thumb)}" alt="" width="56" height="56" loading="lazy" decoding="async">` : `<span aria-hidden="true">${w.emoji}</span>`
+    hasImage(w) ? `<img src="${esc(w.thumb)}" alt="" width="56" height="56" loading="lazy" decoding="async">` : `<span aria-hidden="true">${w.rebus?.hook || w.emoji}</span>`
   }</span>`;
 }
 

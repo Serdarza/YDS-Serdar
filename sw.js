@@ -1,6 +1,6 @@
 // YDS Serdar — Service Worker
 // Yeni sürüm yayınlarken VERSION'ı artır: kullanıcıya "Güncelleme var, yenile" bildirimi çıkar.
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.1.0';
 const SHELL = `yds-shell-${VERSION}`;
 const IMG = 'yds-img-v1';
 const IMG_MAX = 400;

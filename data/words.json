@@ -48,9 +48,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🥁",
+   "meaning": "🚶‍♂️💨",
+   "scene": "🌅",
+   "cue": "TERK ETTİ"
+  }
  },
  {
   "id": "abbreviate",
@@ -100,9 +107,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🌀",
+   "meaning": "✂️🌷",
+   "scene": "🎨",
+   "cue": "KISALTTI"
+  }
  },
  {
   "id": "abolish",
@@ -153,9 +167,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "👮",
+   "meaning": "⛓️🔓",
+   "scene": "🏘️",
+   "cue": "SONA ERDİRDİ"
+  }
  },
  {
   "id": "absorb",
@@ -204,9 +225,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "😤",
+   "meaning": "🥤💧",
+   "scene": "🏊",
+   "cue": "İÇİNE ÇEKTİ"
+  }
  },
  {
   "id": "abstain-from",
@@ -254,13 +282,20 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
   "hookWeak": true,
   "hookAlternatives": [
    "İSTEYEN",
    "TEYZE"
-  ]
+  ],
+  "rebus": {
+   "hook": "🎪",
+   "meaning": "🙅🍰",
+   "scene": "🎡",
+   "cue": "UZAK DURDU"
+  }
  },
  {
   "id": "abundance",
@@ -312,9 +347,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🧣",
+   "meaning": "🌽🍎🎃",
+   "scene": "🌾",
+   "cue": "BOLLUK"
+  }
  },
  {
   "id": "abundant",
@@ -366,9 +408,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🧣",
+   "meaning": "🍊🍊🍊",
+   "scene": "🌳",
+   "cue": "BOL BOL"
+  }
  },
  {
   "id": "accelerate",
@@ -420,9 +469,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🚲",
+   "meaning": "🏎️💨",
+   "scene": "🌃",
+   "cue": "HIZLANDI"
+  }
  },
  {
   "id": "accept",
@@ -473,9 +529,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🧺",
+   "meaning": "🤲🎁",
+   "scene": "🏡",
+   "cue": "KABUL ETTİ"
+  }
  },
  {
   "id": "access",
@@ -521,9 +584,16 @@
    "sceneEn",
    "emoji",
    "accentColor",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "⌚",
+   "meaning": "🚪📚",
+   "scene": "🏛️",
+   "cue": "ERİŞTİ"
+  }
  },
  {
   "id": "accessible-to",
@@ -574,9 +644,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "⛲",
+   "meaning": "👨‍👩‍👧‍👦💧",
+   "scene": "🏘️",
+   "cue": "ERİŞİLEBİLİR"
+  }
  },
  {
   "id": "accommodate",
@@ -627,9 +704,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🗄️",
+   "meaning": "🧳🛏️",
+   "scene": "🏨",
+   "cue": "AĞIRLADI"
+  }
  },
  {
   "id": "accompany",
@@ -681,9 +765,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🏕️",
+   "meaning": "🧒🐕",
+   "scene": "🌲",
+   "cue": "EŞLİK ETTİ"
+  }
  },
  {
   "id": "accomplish",
@@ -733,9 +824,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🐥",
+   "meaning": "🏔️🏆",
+   "scene": "⛺",
+   "cue": "BAŞARDI"
+  }
  },
  {
   "id": "accumulate",
@@ -786,9 +884,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🌰",
+   "meaning": "🐿️📈",
+   "scene": "🍂",
+   "cue": "BİRİKTİRDİ"
+  }
  },
  {
   "id": "accuracy",
@@ -839,9 +944,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🦇",
+   "meaning": "🎯",
+   "scene": "🌙",
+   "cue": "DOĞRULUKLA"
+  }
  },
  {
   "id": "accurate",
@@ -892,9 +1004,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🦇",
+   "meaning": "✅📏",
+   "scene": "📚",
+   "cue": "HATASIZ · DOĞRUDUR"
+  }
  },
  {
   "id": "accurately",
@@ -944,9 +1063,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🦇",
+   "meaning": "💨✨",
+   "scene": "💎",
+   "cue": "HATASIZ BİR ŞEKİLDE"
+  }
  },
  {
   "id": "accuse",
@@ -996,9 +1122,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🔋",
+   "meaning": "👉🦝",
+   "scene": "🔧",
+   "cue": "SUÇLADI"
+  }
  },
  {
   "id": "achieve",
@@ -1048,9 +1181,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🔨",
+   "meaning": "🏆",
+   "scene": "🪵",
+   "cue": "BAŞARDI"
+  }
  },
  {
   "id": "acknowledge-as",
@@ -1100,13 +1240,20 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
   "hookWeak": true,
   "hookAlternatives": [
    "TEKNOLOJİ",
    "AK NALÇA"
-  ]
+  ],
+  "rebus": {
+   "hook": "📦",
+   "meaning": "✍️✅",
+   "scene": "🚪",
+   "cue": "BİLDİRDİ"
+  }
  },
  {
   "id": "acquainted-with",
@@ -1156,9 +1303,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🐑",
+   "meaning": "👂🎶",
+   "scene": "⛰️",
+   "cue": "AŞİNA"
+  }
  },
  {
   "id": "acquire",
@@ -1212,9 +1366,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🪣",
+   "meaning": "💰",
+   "scene": "🌾",
+   "cue": "EDİNDİ"
+  }
  },
  {
   "id": "acquisition",
@@ -1264,9 +1425,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🛂",
+   "meaning": "🗣️🌍",
+   "scene": "✈️",
+   "cue": "EDİNİMİNE"
+  }
  },
  {
   "id": "activity",
@@ -1318,9 +1486,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🐐",
+   "meaning": "🤸⚡",
+   "scene": "🏔️",
+   "cue": "FAALİYET"
+  }
  },
  {
   "id": "adapt",
@@ -1369,9 +1544,16 @@
    "emoji",
    "accentColor",
    "antonyms",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🔌",
+   "meaning": "✅💡",
+   "scene": "🏨",
+   "cue": "UYDU"
+  }
  },
  {
   "id": "addict",
@@ -1419,9 +1601,16 @@
    "sceneEn",
    "emoji",
    "accentColor",
-   "synonyms"
+   "synonyms",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🗿",
+   "meaning": "🍵",
+   "scene": "🫖",
+   "cue": "TİRYAKİSİ"
+  }
  },
  {
   "id": "addiction-to",
@@ -1468,9 +1657,16 @@
    "emoji",
    "accentColor",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🧵",
+   "meaning": "🔁🌙",
+   "scene": "🪡",
+   "cue": "BAĞIMLI"
+  }
  },
  {
   "id": "addition",
@@ -1521,9 +1717,16 @@
    "accentColor",
    "antonyms",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🦷",
+   "meaning": "➕🐊",
+   "scene": "🏥",
+   "cue": "İLAVE"
+  }
  },
  {
   "id": "additionally",
@@ -1572,8 +1775,15 @@
    "emoji",
    "accentColor",
    "synonyms",
-   "suffixRule"
+   "suffixRule",
+   "rebus"
   ],
-  "hookWeak": false
+  "hookWeak": false,
+  "rebus": {
+   "hook": "🦷",
+   "meaning": "🪥➕🧵",
+   "scene": "🛒",
+   "cue": "AYRICA"
+  }
  }
 ]

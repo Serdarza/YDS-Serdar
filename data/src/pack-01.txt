@@ -12,6 +12,7 @@ an keep ; retain ; maintain
 ti "abandon" doğrudan nesne alır (abandon a plan / hope). İsmi abandonment (terk etme). "give up" ve "leave" ile eş anlamlı sorulur.
 sc A cute marching band of small animals walking away over a hill at sunset, leaving a lonely big red drum behind in an empty cobblestone village square.
 em 🥁
+rb 🥁 | 🚶‍♂️💨 | 🌅
 
 @2 V
 ph /əˈbriː.vi.eɪt/
@@ -25,6 +26,7 @@ an lengthen ; expand
 ti İsmi abbreviation (kısaltma) sık geçer: "UN is an abbreviation for ...". Kalıp: abbreviate X to Y (X'i Y olarak kısaltmak).
 sc An artist kneeling by a marbling water tray, lifting a long swirling painted paper that magically shrinks into one small neat tulip pattern; cozy workshop, soft warm light.
 em ✂️
+rb 🌀 | ✂️🌷 | 🎨
 
 @3 V
 ph /əˈbɒl.ɪʃ/
@@ -38,6 +40,7 @@ an establish ; introduce
 ti İsmi abolition: "the abolition of slavery" (köleliğin kaldırılması). Yasa, sistem, gelenek gibi kurumlar için kullanılır; "do away with" ile eş anlamlı sorulur.
 sc A friendly cartoon police officer joyfully snapping open a huge rusty chain lock on a town gate while happy villagers rush through; bright morning light, simple street.
 em 👮
+rb 👮 | ⛓️🔓 | 🏘️
 
 @4 V
 ph /əbˈzɔːb/
@@ -51,6 +54,7 @@ an emit ; release
 ti "be absorbed in" = bir şeye dalmak, kendini kaptırmak (She was absorbed in her book). İsmi absorption (emilim).
 sc A grumpy chubby cartoon giant sipping through an enormous striped straw, draining a backyard swimming pool until it is almost empty, water swirling up the straw; sunny garden.
 em 🧽
+rb 😤 | 🥤💧 | 🏊
 
 @5 V
 ph /əbˈsteɪn frɒm/
@@ -65,6 +69,7 @@ an indulge in
 ti Edatı mutlaka "from": abstain FROM smoking. Eş anlamlısı "refrain from" çok çıkar. "avoid" ise edatsız kullanılır (avoid smoking). Ayrıca seçimde "abstain" = çekimser kalmak.
 sc A chubby little bear wearing a sports headband standing before a colorful dessert stall full of cakes, firmly turning its head away and pushing a cake plate back with its paw; bright fairground.
 em 🙅
+rb 🎪 | 🙅🍰 | 🎡
 
 @6 N
 ph /əˈbʌn.dəns/
@@ -79,6 +84,7 @@ ti Kalıplar: "an abundance of + isim", "in abundance" (bol miktarda). Sıfatı 
 sx -ance → isim (abundance: bolluk) | -ant → sıfat (abundant: bol)
 sc A happy farmer wearing a red bandana dancing in a barn overflowing with golden corn, pumpkins and apples piled to the ceiling; warm golden-hour light through the barn door.
 em 🌽
+rb 🧣 | 🌽🍎🎃 | 🌾
 
 @7 A
 ph /əˈbʌn.dənt/
@@ -93,6 +99,7 @@ ti "be abundant in" = … bakımından zengin olmak. plentiful / ample ile eş, 
 sx -ant → sıfat (abundant: bol) | -ance → isim (abundance: bolluk)
 sc A little girl holding a blue bandana open like a sack under a fruit tree while ripe oranges rain down and overflow onto green grass; bright orchard, clear sky.
 em 🍊
+rb 🧣 | 🍊🍊🍊 | 🌳
 
 @8 V
 ph /əkˈsel.ə.reɪt/
@@ -106,6 +113,7 @@ an decelerate ; slow down
 ti Türevleri: acceleration (hızlanma), accelerator (gaz pedalı). "accelerate the process / growth" sık kalıptır; zıttı decelerate.
 sc A cheerful kid driving a red race car that has an oversized bicycle saddle mounted on its hood; the moment the saddle is attached, the car shoots forward with bright speed trails on a night highway.
 em 🏎️
+rb 🚲 | 🏎️💨 | 🌃
 
 @9 V
 ph /əkˈsept/
@@ -119,6 +127,7 @@ an reject ; refuse ; decline
 ti accept ↔ except (hariç) sık karıştırılır! Türevleri: acceptance (kabul), acceptable (kabul edilebilir). "accept that + cümle" kalıbı sık geçer.
 sc An elderly grandmother smiling as she gently takes a big white wicker basket full of flowers and fruit from a shy little boy at her doorstep; soft spring light.
 em 🧺
+rb 🧺 | 🤲🎁 | 🏡
 
 @10 V
 ph /ˈæk.ses/
@@ -131,6 +140,7 @@ sy reach ; obtain ; enter
 ti İsim olarak edat "to": have access TO education. Fiil olarak edatsız: access the internet. Sıfatı accessible. "access to" kalıbı çok sorulur.
 sc A curious girl touching her glowing bracelet to a giant wooden library door, which swings open to reveal endless shelves of books bathed in warm light.
 em 🔑
+rb ⌚ | 🚪📚 | 🏛️
 
 @11 A
 ph /əkˈses.ə.bəl tuː/
@@ -145,6 +155,7 @@ ti Edat "to": accessible TO everyone. Olumsuzu inaccessible. "-ible / -able" eki
 sx -ible → "-ebilir" sıfatı (accessible: erişilebilir) | access → erişim / erişmek
 sc A small ornate stone water fountain kiosk in a village square, children, an old man and a kid in a wheelchair happily filling cups from its low taps; sunny afternoon.
 em ⛲
+rb ⛲ | 👨‍👩‍👧‍👦💧 | 🏘️
 
 @12 V
 ph /əˈkɒm.ə.deɪt/
@@ -158,6 +169,7 @@ an evict ; turn away
 ti İki anlam: (1) konaklatmak, yer sağlamak (2) uyum sağlamak / karşılamak (accommodate the needs). İsmi accommodation (konaklama). Çift c ve çift m ile yazılır.
 sc A smiling innkeeper placing a glowing lamp on a wooden nightstand beside a freshly made bed as two tired travelers with backpacks enter a cozy guest room.
 em 🛏️
+rb 🗄️ | 🧳🛏️ | 🏨
 
 @13 V
 ph /əˈkʌm.pə.ni/
@@ -171,6 +183,7 @@ an abandon ; leave
 ti Edilgen kalıp çok sık: "be accompanied by" (… eşlik eder). Edatsız kullanılır: accompany someone (accompany WITH denmez). PDF örneği: Pain and fever accompany inflammatory diseases.
 sc A small boy with a big backpack hiking toward a tent on a forest trail, his loyal golden dog trotting closely beside him; soft morning light through pine trees.
 em 🏕️
+rb 🏕️ | 🧒🐕 | 🌲
 
 @14 V
 ph /əˈkʌm.plɪʃ/
@@ -184,6 +197,7 @@ an fail
 ti accomplish = achieve = attain (YDS'nin klasik eş anlamlı üçlüsü). İsmi accomplishment (başarı); "accomplished" sıfat olarak "usta, yetenekli" demektir.
 sc A tiny fluffy yellow chick wearing a mini backpack standing proudly on a snowy mountain summit, wings raised in triumph, a small campsite visible far below; clear blue sky.
 em 🐥
+rb 🐥 | 🏔️🏆 | ⛺
 
 @15 V
 ph /əˈkjuː.mjə.leɪt/
@@ -197,6 +211,7 @@ an disperse ; scatter
 ti İsmi accumulation (birikim). "build up" ile eş anlamlı sorulur. Hem geçişli (accumulate wealth) hem geçişsiz (dust accumulates) kullanılır.
 sc A baby squirrel happily piling acorns and hazelnuts into a tall heap at the foot of an oak tree while its mother points approvingly; autumn forest, golden leaves.
 em 🐿️
+rb 🌰 | 🐿️📈 | 🍂
 
 @16 N
 ph /ˈæk.jə.rə.si/
@@ -211,6 +226,7 @@ ti -acy son eki isim yapar (accuracy, privacy). "with great accuracy" kalıbı s
 sx -acy → isim (accuracy: doğruluk) | -ate → sıfat (accurate) | -ately → zarf (accurately)
 sc A cute white bat swooping through a dark cave and catching a single glowing berry mid-air with pinpoint precision, faint sound-wave ripples around its ears.
 em 🦇
+rb 🦇 | 🎯 | 🌙
 
 @17 A
 ph /ˈæk.jə.rət/
@@ -225,6 +241,7 @@ ti Olumsuzu inaccurate. precise / exact ile eş anlamlı sorulur. Sıfat olduğu
 sx -ate → sıfat (accurate: doğru, hatasız) | -acy → isim | -ately → zarf
 sc A white bat wearing tiny round glasses hanging in a moonlit library, sending gentle sound-wave ripples that perfectly outline a hidden moth among the shelves; cool blue tones.
 em 🎯
+rb 🦇 | ✅📏 | 📚
 
 @18 D
 ph /ˈæk.jə.rət.li/
@@ -239,6 +256,7 @@ ti -ly eki sıfatı zarfa çevirir: accurate → accurately. Zarf fiili niteler 
 sx -ly → zarf (accurately: hatasız bir şekilde) | -ate → sıfat | -acy → isim
 sc A white bat flying swiftly through a narrow twisting crystal cave tunnel, gliding between glowing stalactites without touching any of them; purple and teal lighting.
 em 🦇
+rb 🦇 | 💨✨ | 💎
 
 @19 V
 ph /əˈkjuːz/
@@ -252,6 +270,7 @@ an defend ; acquit
 ti Edat mutlaka "of": accuse someone OF something. Karıştırılanlar: charge someone WITH, blame someone FOR. İsmi accusation (suçlama).
 sc A mechanic in blue overalls pointing in surprise at a sheepish raccoon hugging a heavy car battery in a cluttered garage; playful comic lighting.
 em 🔋
+rb 🔋 | 👉🦝 | 🔧
 
 @20 V
 ph /əˈtʃiːv/
@@ -265,6 +284,7 @@ an fail ; miss
 ti İsmi achievement (başarı). achieve + hedef (goal, success, aim). Nesne alır; "succeed IN doing" kalıbıyla karıştırılmasın.
 sc A cheerful woodpecker holding a tiny hammer, driving a shiny nail into a wooden plank in one perfect strike while other birds clap around it; sunny workshop.
 em 🔨
+rb 🔨 | 🏆 | 🪵
 
 @21 V
 ph /əkˈnɒl.ɪdʒ æz/
@@ -279,6 +299,7 @@ an deny ; ignore
 ti "be acknowledged as" (… olarak kabul edilmek) kalıbı çok sık. "acknowledge receipt of" = alındığını bildirmek. İsmi acknowledgement (kabul, teşekkür).
 sc A smiling woman at her front door receiving an extra cardboard parcel from a courier and nodding while tapping a tablet to confirm delivery; bright porch with potted plants.
 em 📦
+rb 📦 | ✍️✅ | 🚪
 
 @22 A
 ph /əˈkweɪn.tɪd wɪð/
@@ -292,6 +313,7 @@ an unfamiliar with ; ignorant of
 ti Edat "with": be / get acquainted WITH. Eş anlamlısı "familiar with". İsmi acquaintance = tanıdık; aşinalık.
 sc A fluffy white sheep running happily across a green hillside toward a young shepherd who is whistling, the sheep clearly recognizing him; soft golden-hour light.
 em 🐑
+rb 🐑 | 👂🎶 | ⛰️
 
 @23 V
 ph /əˈkwaɪər/
@@ -305,6 +327,7 @@ an lose ; forfeit
 ti "acquire a language / skill / habit" kalıpları sık. İsmi acquisition (edinim): "language acquisition". Sıfatı acquired: "acquired immunity" (kazanılmış bağışıklık).
 sc A boy pulling a rope at an old stone well, lifting up a glowing antique treasure chest full of gold coins, his eyes wide with joy; quiet countryside courtyard.
 em 🪣
+rb 🪣 | 💰 | 🌾
 
 @24 N
 ph /ˌæk.wɪˈzɪʃ.ən/
@@ -319,6 +342,7 @@ ti "language acquisition" en sık kalıptır. Ekonomide acquisition = (şirket) 
 sx -sition → isim (acquisition: edinim) | acquire → fiil (edinmek)
 sc A young traveler holding a passport with a fresh colorful stamp, sitting in a foreign café while little floating picture icons of fruit, a train and a sun circle around her head.
 em 🛂
+rb 🛂 | 🗣️🌍 | ✈️
 
 @25 N
 ph /ækˈtɪv.ə.ti/
@@ -332,6 +356,7 @@ an inactivity ; idleness
 ti "physical activity", "human activity" kalıpları çok sık. Türevler: activist (aktivist), active, activate. Çoğulu activities.
 sc A fluffy white Angora goat with long silky curls energetically jumping, climbing rocks and skipping across a sunny mountain meadow, full of motion.
 em 🐐
+rb 🐐 | 🤸⚡ | 🏔️
 
 @26 V
 ph /əˈdæpt/
@@ -345,6 +370,7 @@ an resist
 ti adapt TO (uyum sağlamak), adapt FOR (uyarlamak: a novel adapted for film). adapt ↔ adopt (benimsemek) ↔ adept (usta) sık karıştırılır! İsmi adaptation.
 sc A small cartoon robot happily plugging a chunky travel adapter into a wall socket, its lamp lighting up instantly; tidy hotel room, warm light.
 em 🔌
+rb 🔌 | ✅💡 | 🏨
 
 @27 N
 ph /ˈæd.ɪkt/
@@ -357,6 +383,7 @@ sy fan ; devotee ; user
 ti İsim (bağımlı kişi): a coffee addict. Sıfatı addicted TO: be addicted to gambling. İsmi addiction (bağımlılık). PDF: drug addict = uyuşturucu bağımlısı.
 sc A sleepy cartoon man standing perfectly still like a rock pillar next to a steaming tea samovar, eyes glued to his tea glass, a tiny stalagmite growing at his feet; cozy café.
 em ☕
+rb 🗿 | 🍵 | 🫖
 
 @28 N
 ph /əˈdɪk.ʃən tuː/
@@ -370,6 +397,7 @@ ti Edat "to": addiction TO something. addictive (bağımlılık yapan) ile addic
 sx -tion → isim (addiction: bağımlılık) | addict → bağımlı kişi | addictive → bağımlılık yapan
 sc An elderly woman in pajamas sewing at an old sewing machine at midnight, surrounded by towering piles of colorful fabric, unable to stop; moonlight through the window, cozy lamp.
 em 🧵
+rb 🧵 | 🔁🌙 | 🪡
 
 @29 N
 ph /əˈdɪʃ.ən/
@@ -384,6 +412,7 @@ ti "in addition to + isim / -ing" (…e ek olarak) YDS'nin en sık kalıplarınd
 sx -tion → isim (addition: ilave) | additional → sıfat | additionally → zarf
 sc A friendly dentist placing one shiny new tooth into the wide grin of a happy cartoon crocodile sitting in a dental chair; bright clean clinic.
 em 🦷
+rb 🦷 | ➕🐊 | 🏥
 
 @30 D
 ph /əˈdɪʃ.ən.əl.i/
@@ -397,3 +426,4 @@ ti Cümle başında virgülle gelir: "Additionally, ..." furthermore / moreover 
 sx -ally → zarf (additionally: ayrıca) | addition → isim | additional → sıfat
 sc A little beaver at a shop counter holding a toothbrush in one paw and proudly adding a giant roll of dental floss to its shopping basket; bright pastel store.
 em ➕
+rb 🦷 | 🪥➕🧵 | 🛒

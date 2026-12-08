@@ -21,7 +21,7 @@
 - 20 paket × 50 kelime. Kelime havuzunda arama (kelime, anlam veya çağrışım), tür filtresi ve favoriler var.
 - Seslendirme (Web Speech API): ABD veya İngiliz aksanı, 3 hız seçeneği, isteğe bağlı otomatik okuma.
 - **İnternetsiz çalışır**, telefona uygulama gibi kurulur. İlerlemeni JSON olarak dışa ve içe aktarabilirsin.
-- Görsel olmayan kelimelerde emoji ve renk gradyanından oluşan şık bir yedek görünüm gösterilir. Görseller eklendikçe uygulama onları otomatik kullanır.
+- **Rebus sahneleri:** Görseli olmayan kelimelerde çağrışım nesnesi ➜ anlam aynı sahnede gösterilir (🥁 BANDO ➜ 🚶‍♂️💨 TERK ETTİ). Etiketler karta dokununca açılır. Görseller eklendikçe uygulama onları otomatik kullanır.
 
 ## 📲 Telefona kurulum
 
@@ -115,6 +115,7 @@ Prompt yapısı (`scripts/image-prompt.txt`): **STYLE + " Scene: " + sceneEn + "
 - **Çağrışım cümlesi:** Çağrışım kelimesi BÜYÜK harfle cümlenin başında yer alır ve cümlede kelimenin **anlamını gerçekleştirir**. Cümle kısa ve komik olmalı.
 - **Örnek cümle:** Akademik YDS üslubunda (bilim, sağlık, tarih, ekonomi, çevre), 12-22 kelime, kelime PDF'teki anlamıyla kullanılır.
 - **Sahne (sceneEn):** **Çağrışım nesnesi ve anlam aynı sahnede** yer alır, nesne eylemin merkezindedir. Tek bir ana eylem, en fazla 2 karakter, sade arka plan. **Yazı, harf, tabela, marka, gerçek kişi, şiddet yok.** En fazla 45 kelime.
+- **Rebus (`rb`):** `çağrışım emojisi | anlam emojisi | ortam emojisi`. Anlam etiketi, çağrışım cümlesindeki BÜYÜK harfli ifadeden otomatik çıkarılır.
 - Aynı kökten gelen kelimelerde `sx` (suffixRule) doldurulur. Cümle, sahne ve renkler birbirinden farklı tutulur.
 
 ## 📄 Kaynak ve telif

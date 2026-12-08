@@ -16,6 +16,7 @@ Paket dosyası biçimi (her kelime bir blok):
     sx ...                    -> (ops.) suffixRule
     sc ...                    -> sceneEn
     em 🛏️                     -> emoji
+    rb 🗄️ | 🧳🛏️ | 🏨          -> rebus sahnesi: çağrışım emojisi | anlam emojisi | ortam emojisi
     co #f59e0b                -> (ops.) accentColor
     wd earthquake             -> (ops.) kelime düzeltmesi (pdf-issues'ta gerekçesi olmalı)
     mn ...                    -> (ops.) anlam bölme düzeltmesi (yalnızca PDF metni, değiştirilmeden)
@@ -50,7 +51,26 @@ PALETTE = ["#f59e0b", "#38bdf8", "#a78bfa", "#34d399", "#f472b6", "#fb923c",
 KEYS = {"ph": "phonetic", "ok": "trPronunciation", "hk": "mnemonicHook", "ms": "mnemonicSentence",
         "en": "exampleEn", "tr": "exampleTr", "sy": "synonyms", "an": "antonyms", "ti": "examTip",
         "sx": "suffixRule", "sc": "sceneEn", "em": "emoji", "co": "accentColor", "wk": "hookAlternatives",
-        "wd": "wordFix", "mn": "meaningFix", "cz": "cloze"}
+        "wd": "wordFix", "mn": "meaningFix", "cz": "cloze", "rb": "rebus"}
+
+UPPER = "A-ZÇĞİÖŞÜÂÎÛ"
+
+
+def meaning_cue(sentence, hook):
+    """Çağrışım cümlesindeki BÜYÜK harfli anlam ifadesini çıkar: '... kasabayı TERK ETTİ.' -> 'TERK ETTİ'"""
+    hook_words = set(hook.upper().split())
+    runs, cur = [], []
+    for tok in re.findall(rf"[{UPPER}a-zçğıöşüâîû']+|[^\s]", sentence):
+        core = tok.split("'")[0]
+        if len(core) >= 2 and re.fullmatch(rf"[{UPPER}]+", core) and core not in hook_words:
+            cur.append(core)
+        else:
+            if cur:
+                runs.append(" ".join(cur))
+            cur = []
+    if cur:
+        runs.append(" ".join(cur))
+    return " · ".join(runs[:2])
 
 
 def slug(s):
@@ -195,8 +215,21 @@ def main():
         }
         if alts:
             w["hookAlternatives"] = alts
+        # rebus (görsel yokken gösterilen sahne): "rb çağrışım-emojisi | anlam-emojisi | ortam-emojisi"
+        rb = [x.strip() for x in a.get("rebus", "").split("|")]
+        w["rebus"] = {
+            "hook": rb[0] if rb and rb[0] else w["emoji"],
+            "meaning": rb[1] if len(rb) > 1 else "",
+            "scene": rb[2] if len(rb) > 2 else "",
+            "cue": meaning_cue(w["mnemonicSentence"], w["mnemonicHook"]),
+        }
+        w["generated"].append("rebus")
 
         # kontroller
+        if not w["rebus"]["meaning"]:
+            warns.append(f"{no} {lemma}: rebus anlam emojisi yok")
+        if not w["rebus"]["cue"]:
+            warns.append(f"{no} {lemma}: çağrışım cümlesinde BÜYÜK harfli anlam ifadesi yok")
         for k in ("phonetic", "trPronunciation", "mnemonicHook", "mnemonicSentence", "exampleEn",
                   "exampleTr", "examTip", "sceneEn"):
             if not w[k]:
