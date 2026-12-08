@@ -1,0 +1,13 @@
+no,kelime,sorun,aciklama
+5,abstain from,hatali_esanlamli,"PDF eş anlamlı olarak 'avoid from' veriyor; İngilizcede 'avoid' edatsız kullanılır. Eş anlamlı listesinde 'avoid' olarak düzeltildi, anlam aynen korundu."
+59,approach,bozuk_parantez,"(1) anlamındaki örnek parantezi kapanmıyor; (1) ve (2) anlamları otomatik ayrılamadı, anlam elle bölündü (metin değiştirilmedi)."
+71,associate,bozuk_parantez,"Örnek cümle '(*' olmadan başlıyor ve '(1)' numarası eksik; anlam elle bölündü."
+74,astonishment,tur_anlam_uyumsuz,"İsim olan kelimeye fiil anlamı verilmiş ('şaşırtmak, şaşırmak'). PDF anlamı korundu, tür İsim olarak işaretlendi."
+78,attainment,tur_anlam_uyumsuz,"İsim olan kelimeye fiil anlamı verilmiş ('ulaşmak, erişmek'). PDF anlamı korundu, tür İsim."
+250,customary,bozuk_parantez,"'(= traditional' parantezi kapanmıyor."
+309,discuss about,dilbilgisi,"'discuss' İngilizcede edatsız kullanılır ('discuss about' yanlıştır); kelime PDF'teki gibi bırakıldı, sınav tüyosunda uyarı verildi."
+338,earth,kesik_kelime,"PDF'te 'earth*****' yazıyor, anlam 'deprem'. Kelime 'earthquake' olarak tamamlandı."
+671,odd,bozuk_parantez,"'(=strange, weird *(wiyırd)' parantezleri kapanmıyor."
+883,spoiled,bozuk_parantez,"'(= mischievous (=misçivıs)' parantezleri kapanmıyor."
+896,stealthily,bozuk_parantez,"'(= sneakily (snikili)' parantezleri kapanmıyor; okunuş ipucu ayrıldı."
+951,treasure,bozuk_parantez,"Başlık 'treasure (trejı= )= hazine' biçiminde bozuk; okunuş 'trejı' ayrıldı, anlam 'hazine'."

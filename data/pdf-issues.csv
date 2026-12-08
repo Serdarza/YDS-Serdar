@@ -1,0 +1,88 @@
+﻿no,kelime,sorun,aciklama
+5,abstain from,hatali_esanlamli,"PDF eş anlamlı olarak 'avoid from' veriyor; İngilizcede 'avoid' edatsız kullanılır. Eş anlamlı listesinde 'avoid' olarak düzeltildi, anlam aynen korundu."
+13,accompany,cok_satir,"3 satıra bölünmüş, birleştirildi"
+21,acknowledge as,cok_satir,"2 satıra bölünmüş, birleştirildi"
+23,acquire,cok_satir,"2 satıra bölünmüş, birleştirildi"
+30,additionally,cok_satir,"2 satıra bölünmüş, birleştirildi"
+34,administer,cok_satir,"2 satıra bölünmüş, birleştirildi"
+37,adopt,cok_satir,"2 satıra bölünmüş, birleştirildi"
+59,approach,bozuk_parantez,"(1) anlamındaki örnek parantezi kapanmıyor; (1) ve (2) anlamları otomatik ayrılamadı, anlam elle bölündü (metin değiştirilmedi)."
+59,approach,cok_satir,"3 satıra bölünmüş, birleştirildi"
+59,approach,parantez,Açılan/kapanan parantez sayısı eşit değil
+67,assemble,cok_satir,"2 satıra bölünmüş, birleştirildi"
+71,associate,bozuk_parantez,Örnek cümle '(*' olmadan başlıyor ve '(1)' numarası eksik; anlam elle bölündü.
+71,associate,cok_satir,"4 satıra bölünmüş, birleştirildi"
+71,associate,parantez,Açılan/kapanan parantez sayısı eşit değil
+72,assume,cok_satir,"3 satıra bölünmüş, birleştirildi"
+74,astonishment,tur_anlam_uyumsuz,"İsim olan kelimeye fiil anlamı verilmiş ('şaşırtmak, şaşırmak'). PDF anlamı korundu, tür İsim olarak işaretlendi."
+78,attainment,tur_anlam_uyumsuz,"İsim olan kelimeye fiil anlamı verilmiş ('ulaşmak, erişmek'). PDF anlamı korundu, tür İsim."
+144,clearance,cok_satir,"2 satıra bölünmüş, birleştirildi"
+148,coincide with,cok_satir,"2 satıra bölünmüş, birleştirildi"
+157,commit,cok_satir,"2 satıra bölünmüş, birleştirildi"
+158,commit,tekrar,157. kayıtla aynı
+168,compete with,cok_satir,"2 satıra bölünmüş, birleştirildi"
+174,compose,cok_satir,"2 satıra bölünmüş, birleştirildi"
+179,conceive as,cok_satir,"2 satıra bölünmüş, birleştirildi"
+184,conduct,cok_satir,"2 satıra bölünmüş, birleştirildi"
+185,conduct,tekrar,184. kayıtla aynı
+188,confine to,cok_satir,"2 satıra bölünmüş, birleştirildi"
+189,confirm,cok_satir,"2 satıra bölünmüş, birleştirildi"
+200,considerable,cok_satir,"2 satıra bölünmüş, birleştirildi"
+207,constantly,tekrar,206. kayıtla aynı
+218,contract,cok_satir,"2 satıra bölünmüş, birleştirildi"
+230,correspond to,cok_satir,"2 satıra bölünmüş, birleştirildi"
+234,course,cok_satir,"2 satıra bölünmüş, birleştirildi"
+250,customary,bozuk_parantez,'(= traditional' parantezi kapanmıyor.
+250,customary,parantez,Açılan/kapanan parantez sayısı eşit değil
+256,decipher,tekrar,255. kayıtla aynı
+271,deliver,cok_satir,"2 satıra bölünmüş, birleştirildi"
+275,demonstrate,cok_satir,"2 satıra bölünmüş, birleştirildi"
+276,deny,cok_satir,"2 satıra bölünmüş, birleştirildi"
+283,design,tekrar,282. kayıtla aynı
+295,determination,cok_satir,"2 satıra bölünmüş, birleştirildi"
+297,develop,cok_satir,"2 satıra bölünmüş, birleştirildi"
+309,discuss about,dilbilgisi,"'discuss' İngilizcede edatsız kullanılır ('discuss about' yanlıştır); kelime PDF'teki gibi bırakıldı, sınav tüyosunda uyarı verildi."
+317,dispute,cok_satir,"2 satıra bölünmüş, birleştirildi"
+322,distort,cok_satir,"2 satıra bölünmüş, birleştirildi"
+332,dramatic,cok_satir,"2 satıra bölünmüş, birleştirildi"
+333,draw,cok_satir,"2 satıra bölünmüş, birleştirildi"
+338,earth,kesik_kelime,"PDF'te 'earth*****' yazıyor, anlam 'deprem'. Kelime 'earthquake' olarak tamamlandı."
+344,eliminate,cok_satir,"2 satıra bölünmüş, birleştirildi"
+345,elimination,cok_satir,"2 satıra bölünmüş, birleştirildi"
+369,epic,tekrar,368. kayıtla aynı
+374,equip,tekrar,373. kayıtla aynı
+384,evolve,tekrar,383. kayıtla aynı
+403,expire,tekrar,402. kayıtla aynı
+411,extend,cok_satir,"2 satıra bölünmüş, birleştirildi"
+438,fit,cok_satir,"3 satıra bölünmüş, birleştirildi"
+446,fluctuate,tekrar,445. kayıtla aynı
+448,fold,cok_satir,"2 satıra bölünmüş, birleştirildi"
+454,forgery,tekrar,453. kayıtla aynı
+459,fortify,cok_satir,"2 satıra bölünmüş, birleştirildi"
+532,incapacitate,cok_satir,"2 satıra bölünmüş, birleştirildi"
+561,insulate (against),cok_satir,"2 satıra bölünmüş, birleştirildi"
+624,master,cok_satir,"2 satıra bölünmüş, birleştirildi"
+662,obscure,cok_satir,"2 satıra bölünmüş, birleştirildi"
+671,odd,bozuk_parantez,"'(=strange, weird *(wiyırd)' parantezleri kapanmıyor."
+671,odd,parantez,Açılan/kapanan parantez sayısı eşit değil
+690,overlook,cok_satir,"2 satıra bölünmüş, birleştirildi"
+692,overtake,tekrar,691. kayıtla aynı
+716,plague (pleyg),cok_satir,"2 satıra bölünmüş, birleştirildi"
+722,point,cok_satir,"2 satıra bölünmüş, birleştirildi"
+766,raise,cok_satir,"2 satıra bölünmüş, birleştirildi"
+825,rough (raf),cok_satir,"2 satıra bölünmüş, birleştirildi"
+877,spectacular,tekrar,876. kayıtla aynı
+883,spoiled,bozuk_parantez,'(= mischievous (=misçivıs)' parantezleri kapanmıyor.
+883,spoiled,parantez,Açılan/kapanan parantez sayısı eşit değil
+890,stage,tekrar,889. kayıtla aynı
+896,stealthily,bozuk_parantez,'(= sneakily (snikili)' parantezleri kapanmıyor; okunuş ipucu ayrıldı.
+896,stealthily (steltili),parantez,Açılan/kapanan parantez sayısı eşit değil
+929,tasteful,cok_satir,"2 satıra bölünmüş, birleştirildi"
+933,terminal,cok_satir,"2 satıra bölünmüş, birleştirildi"
+943,tough,cok_satir,"2 satıra bölünmüş, birleştirildi"
+948,train,cok_satir,"2 satıra bölünmüş, birleştirildi"
+951,treasure,bozuk_parantez,"Başlık 'treasure (trejı= )= hazine' biçiminde bozuk; okunuş 'trejı' ayrıldı, anlam 'hazine'."
+960,uncultured,cok_satir,"2 satıra bölünmüş, birleştirildi"
+963,undertake,tekrar,962. kayıtla aynı
+969,unwind,cok_satir,"2 satıra bölünmüş, birleştirildi"
+994,withdraw from,cok_satir,"2 satıra bölünmüş, birleştirildi"

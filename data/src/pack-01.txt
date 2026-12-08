@@ -1,0 +1,399 @@
+# Paket 1 (1-50)
+
+@1 V
+ph /əˈbæn.dən/
+ok ı-BEN-dın
+hk BANDO
+ms BANDO ekibi koca davulunu meydanda bırakıp kasabayı TERK ETTİ.
+en Many farmers were forced to abandon their land after years of severe drought destroyed the region's crops.
+tr Bölgedeki mahsulü yıllarca süren şiddetli kuraklık yok edince pek çok çiftçi topraklarını terk etmek zorunda kaldı.
+sy desert
+an keep ; retain ; maintain
+ti "abandon" doğrudan nesne alır (abandon a plan / hope). İsmi abandonment (terk etme). "give up" ve "leave" ile eş anlamlı sorulur.
+sc A cute marching band of small animals walking away over a hill at sunset, leaving a lonely big red drum behind in an empty cobblestone village square.
+em 🥁
+
+@2 V
+ph /əˈbriː.vi.eɪt/
+ok ı-BRİ-vi-eyt
+hk EBRU
+ms EBRU ustası upuzun desenini tek bir küçük laleye KISALTTI.
+en Scientists often abbreviate long chemical names so that complex formulas can be read and shared more easily.
+tr Bilim insanları, karmaşık formüllerin daha kolay okunup paylaşılabilmesi için uzun kimyasal adları sık sık kısaltır.
+sy shorten ; condense ; abridge
+an lengthen ; expand
+ti İsmi abbreviation (kısaltma) sık geçer: "UN is an abbreviation for ...". Kalıp: abbreviate X to Y (X'i Y olarak kısaltmak).
+sc An artist kneeling by a marbling water tray, lifting a long swirling painted paper that magically shrinks into one small neat tulip pattern; cozy workshop, soft warm light.
+em ✂️
+
+@3 V
+ph /əˈbɒl.ɪʃ/
+ok ı-BO-liş
+hk POLİS
+ms POLİS, kasabadaki saçma yasağın zincirini kırıp yasağı SONA ERDİRDİ.
+en Many countries decided to abolish the death penalty during the twentieth century following long public debates.
+tr Pek çok ülke, uzun kamuoyu tartışmalarının ardından yirminci yüzyılda idam cezasını kaldırmaya karar verdi.
+sy eliminate ; end ; abrogate
+an establish ; introduce
+ti İsmi abolition: "the abolition of slavery" (köleliğin kaldırılması). Yasa, sistem, gelenek gibi kurumlar için kullanılır; "do away with" ile eş anlamlı sorulur.
+sc A friendly cartoon police officer joyfully snapping open a huge rusty chain lock on a town gate while happy villagers rush through; bright morning light, simple street.
+em 👮
+
+@4 V
+ph /əbˈzɔːb/
+ok ıb-ZORB
+hk ZORBA
+ms ZORBA dev, kocaman bir pipetle havuzdaki bütün suyu İÇİNE ÇEKTİ.
+en Plants absorb carbon dioxide from the atmosphere and use sunlight to convert it into chemical energy.
+tr Bitkiler atmosferden karbondioksiti emer ve güneş ışığını kullanarak onu kimyasal enerjiye dönüştürür.
+sy soak up ; take in
+an emit ; release
+ti "be absorbed in" = bir şeye dalmak, kendini kaptırmak (She was absorbed in her book). İsmi absorption (emilim).
+sc A grumpy chubby cartoon giant sipping through an enormous striped straw, draining a backyard swimming pool until it is almost empty, water swirling up the straw; sunny garden.
+em 🧽
+
+@5 V
+ph /əbˈsteɪn frɒm/
+ok ıb-STEYN from
+hk STANT
+wk İSTEYEN ; TEYZE
+ms STANT dolusu pastaya rağmen diyetteki ayıcık tatlılardan UZAK DURDU.
+en Patients are advised to abstain from alcohol for at least two days before undergoing this medical test.
+tr Hastaların bu tıbbi testten önce en az iki gün alkolden uzak durmaları tavsiye edilir.
+sy -avoid from ; avoid ; refrain from
+an indulge in
+ti Edatı mutlaka "from": abstain FROM smoking. Eş anlamlısı "refrain from" çok çıkar. "avoid" ise edatsız kullanılır (avoid smoking). Ayrıca seçimde "abstain" = çekimser kalmak.
+sc A chubby little bear wearing a sports headband standing before a colorful dessert stall full of cakes, firmly turning its head away and pushing a cake plate back with its paw; bright fairground.
+em 🙅
+
+@6 N
+ph /əˈbʌn.dəns/
+ok ı-BAN-dıns
+hk BANDANA
+ms BANDANA'lı çiftçi, BOLLUK içindeki ambarda mısır yığınlarının arasında dans etti.
+en The region is famous for its abundance of natural resources, including fresh water, forests and minerals.
+tr Bölge, tatlı su, ormanlar ve mineraller de dahil olmak üzere doğal kaynaklarının bolluğuyla ünlüdür.
+sy plenty ; wealth ; profusion
+an scarcity ; shortage ; lack
+ti Kalıplar: "an abundance of + isim", "in abundance" (bol miktarda). Sıfatı abundant, zarfı abundantly. Zıttı scarcity sık çeldiricidir.
+sx -ance → isim (abundance: bolluk) | -ant → sıfat (abundant: bol)
+sc A happy farmer wearing a red bandana dancing in a barn overflowing with golden corn, pumpkins and apples piled to the ceiling; warm golden-hour light through the barn door.
+em 🌽
+
+@7 A
+ph /əˈbʌn.dənt/
+ok ı-BAN-dınt
+hk BANDANA
+ms BANDANA'sını ağacın altına serdi, dakikalar içinde BOL BOL meyveyle doldu taştı.
+en Fish were once abundant in these coastal waters, but overfishing has dramatically reduced their numbers.
+tr Bu kıyı sularında balıklar bir zamanlar boldu, ancak aşırı avlanma sayılarını büyük ölçüde azalttı.
+sy plentiful ; ample ; copious
+an scarce ; rare ; sparse
+ti "be abundant in" = … bakımından zengin olmak. plentiful / ample ile eş, scarce ile zıt anlamlı sorulur. İsmi abundance.
+sx -ant → sıfat (abundant: bol) | -ance → isim (abundance: bolluk)
+sc A little girl holding a blue bandana open like a sack under a fruit tree while ripe oranges rain down and overflow onto green grass; bright orchard, clear sky.
+em 🍊
+
+@8 V
+ph /əkˈsel.ə.reɪt/
+ok ık-SE-lı-reyt
+hk EK SELE
+ms EK SELE takınca araba roket gibi HIZLANDI.
+en Rising global temperatures could accelerate the melting of polar ice and cause sea levels to rise faster.
+tr Artan küresel sıcaklıklar kutup buzullarının erimesini hızlandırabilir ve deniz seviyesinin daha hızlı yükselmesine yol açabilir.
+sy speed up ; hasten ; quicken
+an decelerate ; slow down
+ti Türevleri: acceleration (hızlanma), accelerator (gaz pedalı). "accelerate the process / growth" sık kalıptır; zıttı decelerate.
+sc A cheerful kid driving a red race car that has an oversized bicycle saddle mounted on its hood; the moment the saddle is attached, the car shoots forward with bright speed trails on a night highway.
+em 🏎️
+
+@9 V
+ph /əkˈsept/
+ok ık-SEPT
+hk AK SEPET
+ms AK SEPET'teki hediyeyi gülümseyerek KABUL ETTİ.
+en Most scientists now accept that human activity is the main cause of recent climate change.
+tr Bilim insanlarının çoğu artık son dönemdeki iklim değişikliğinin ana nedeninin insan faaliyetleri olduğunu kabul ediyor.
+sy agree to ; admit ; take
+an reject ; refuse ; decline
+ti accept ↔ except (hariç) sık karıştırılır! Türevleri: acceptance (kabul), acceptable (kabul edilebilir). "accept that + cümle" kalıbı sık geçer.
+sc An elderly grandmother smiling as she gently takes a big white wicker basket full of flowers and fruit from a shy little boy at her doorstep; soft spring light.
+em 🧺
+
+@10 V
+ph /ˈæk.ses/
+ok EK-ses
+hk AKSESUAR
+ms AKSESUAR bilekliğini kapıya dokundurunca dev kütüphaneye ERİŞTİ.
+en In many rural areas, people still cannot access clean drinking water or basic health services.
+tr Pek çok kırsal bölgede insanlar hâlâ temiz içme suyuna veya temel sağlık hizmetlerine erişemiyor.
+sy reach ; obtain ; enter
+ti İsim olarak edat "to": have access TO education. Fiil olarak edatsız: access the internet. Sıfatı accessible. "access to" kalıbı çok sorulur.
+sc A curious girl touching her glowing bracelet to a giant wooden library door, which swings open to reveal endless shelves of books bathed in warm light.
+em 🔑
+
+@11 A
+ph /əkˈses.ə.bəl tuː/
+ok ık-SE-sı-bıl tu
+hk EK SEBİL
+ms EK SEBİL kurulunca su, köydeki herkes için ERİŞİLEBİLİR oldu.
+en The new museum was designed to be fully accessible to visitors with disabilities and elderly people.
+tr Yeni müze, engelli ziyaretçiler ve yaşlılar için tamamen erişilebilir olacak şekilde tasarlandı.
+sy available ; reachable ; within reach
+an inaccessible ; unreachable
+ti Edat "to": accessible TO everyone. Olumsuzu inaccessible. "-ible / -able" eki "-ebilir" anlamı verir.
+sx -ible → "-ebilir" sıfatı (accessible: erişilebilir) | access → erişim / erişmek
+sc A small ornate stone water fountain kiosk in a village square, children, an old man and a kid in a wheelchair happily filling cups from its low taps; sunny afternoon.
+em ⛲
+
+@12 V
+ph /əˈkɒm.ə.deɪt/
+ok ı-KOM-ı-deyt
+hk KOMODİN
+ms KOMODİN'in üstüne lamba koyup gelen misafirleri sıcacık AĞIRLADI.
+en The new dormitory can accommodate up to three hundred students during the academic year.
+tr Yeni yurt, akademik yıl boyunca üç yüze kadar öğrenciyi ağırlayabilir.
+sy house ; lodge ; host
+an evict ; turn away
+ti İki anlam: (1) konaklatmak, yer sağlamak (2) uyum sağlamak / karşılamak (accommodate the needs). İsmi accommodation (konaklama). Çift c ve çift m ile yazılır.
+sc A smiling innkeeper placing a glowing lamp on a wooden nightstand beside a freshly made bed as two tired travelers with backpacks enter a cozy guest room.
+em 🛏️
+
+@13 V
+ph /əˈkʌm.pə.ni/
+ok ı-KAM-pı-ni
+hk KAMP
+ms KAMP'a giden küçük çocuğa sadık köpeği yol boyunca EŞLİK ETTİ.
+en Severe headaches are often accompanied by nausea and sensitivity to light in patients with migraine.
+tr Migren hastalarında şiddetli baş ağrılarına çoğu zaman bulantı ve ışığa duyarlılık eşlik eder.
+sy go with ; attend
+an abandon ; leave
+ti Edilgen kalıp çok sık: "be accompanied by" (… eşlik eder). Edatsız kullanılır: accompany someone (accompany WITH denmez). PDF örneği: Pain and fever accompany inflammatory diseases.
+sc A small boy with a big backpack hiking toward a tent on a forest trail, his loyal golden dog trotting closely beside him; soft morning light through pine trees.
+em 🏕️
+
+@14 V
+ph /əˈkʌm.plɪʃ/
+ok ı-KAM-pliş
+hk KAMP PİLİCİ
+ms KAMP PİLİCİ minik sırt çantasıyla dağın zirvesine tırmanıp imkânsızı BAŞARDI.
+en The research team accomplished its goal of mapping the entire genome in less than two years.
+tr Araştırma ekibi, genomun tamamını iki yıldan kısa sürede haritalama hedefini başardı.
+sy complete ; fulfil ; attain
+an fail
+ti accomplish = achieve = attain (YDS'nin klasik eş anlamlı üçlüsü). İsmi accomplishment (başarı); "accomplished" sıfat olarak "usta, yetenekli" demektir.
+sc A tiny fluffy yellow chick wearing a mini backpack standing proudly on a snowy mountain summit, wings raised in triumph, a small campsite visible far below; clear blue sky.
+em 🐥
+
+@15 V
+ph /əˈkjuː.mjə.leɪt/
+ok ı-KYU-myu-leyt
+hk KÜMELE
+ms KÜMELE dedi anne sincap; yavrusu da fındıkları ağacın dibinde BİRİKTİRDİ.
+en Plastic waste continues to accumulate in the oceans, threatening marine life and entering the food chain.
+tr Plastik atıklar okyanuslarda birikmeye devam ederek deniz yaşamını tehdit ediyor ve besin zincirine giriyor.
+sy gather ; amass ; build up ; collect
+an disperse ; scatter
+ti İsmi accumulation (birikim). "build up" ile eş anlamlı sorulur. Hem geçişli (accumulate wealth) hem geçişsiz (dust accumulates) kullanılır.
+sc A baby squirrel happily piling acorns and hazelnuts into a tall heap at the foot of an oak tree while its mother points approvingly; autumn forest, golden leaves.
+em 🐿️
+
+@16 N
+ph /ˈæk.jə.rə.si/
+ok EK-yı-rı-si
+hk AK YARASA
+ms AK YARASA zifiri karanlıkta bile meyveyi milimetrik bir DOĞRULUKLA yakaladı.
+en The accuracy of weather forecasts has improved considerably thanks to satellites and powerful computer models.
+tr Hava tahminlerinin doğruluğu, uydular ve güçlü bilgisayar modelleri sayesinde önemli ölçüde arttı.
+sy precision ; correctness ; exactness
+an inaccuracy ; error
+ti -acy son eki isim yapar (accuracy, privacy). "with great accuracy" kalıbı sık geçer. Sıfatı accurate, zarfı accurately.
+sx -acy → isim (accuracy: doğruluk) | -ate → sıfat (accurate) | -ately → zarf (accurately)
+sc A cute white bat swooping through a dark cave and catching a single glowing berry mid-air with pinpoint precision, faint sound-wave ripples around its ears.
+em 🦇
+
+@17 A
+ph /ˈæk.jə.rət/
+ok EK-yı-rıt
+hk AK YARASA
+ms AK YARASA'nın sonarı asla şaşmaz; ölçümleri hep HATASIZ ve DOĞRUDUR.
+en Accurate diagnosis at an early stage greatly increases the chances of successful treatment for cancer patients.
+tr Erken aşamada doğru teşhis, kanser hastalarında başarılı tedavi şansını büyük ölçüde artırır.
+sy exact
+an inaccurate ; incorrect
+ti Olumsuzu inaccurate. precise / exact ile eş anlamlı sorulur. Sıfat olduğu için isimden önce gelir: an accurate measurement.
+sx -ate → sıfat (accurate: doğru, hatasız) | -acy → isim | -ately → zarf
+sc A white bat wearing tiny round glasses hanging in a moonlit library, sending gentle sound-wave ripples that perfectly outline a hidden moth among the shelves; cool blue tones.
+em 🎯
+
+@18 D
+ph /ˈæk.jə.rət.li/
+ok EK-yı-rıt-li
+hk AK YARASA
+ms AK YARASA dar mağara tünelinde duvarlara hiç değmeden HATASIZ BİR ŞEKİLDE uçtu.
+en Modern instruments allow researchers to measure the age of ancient rocks more accurately than ever before.
+tr Modern aletler, araştırmacıların eski kayaların yaşını hiç olmadığı kadar doğru bir şekilde ölçmesini sağlıyor.
+sy exactly
+an inaccurately
+ti -ly eki sıfatı zarfa çevirir: accurate → accurately. Zarf fiili niteler (measure accurately). "precisely" ile eş anlamlı sorulur.
+sx -ly → zarf (accurately: hatasız bir şekilde) | -ate → sıfat | -acy → isim
+sc A white bat flying swiftly through a narrow twisting crystal cave tunnel, gliding between glowing stalactites without touching any of them; purple and teal lighting.
+em 🦇
+
+@19 V
+ph /əˈkjuːz/
+ok ı-KYUZ
+hk AKÜ
+ms AKÜ'yü kim aldı? Tamirci, aküye sarılmış rakunu hırsızlıkla SUÇLADI.
+en The company was accused of polluting the river after thousands of dead fish were found downstream.
+tr Nehrin aşağı kesimlerinde binlerce ölü balık bulununca şirket nehri kirletmekle suçlandı.
+sy charge ; blame ; indict
+an defend ; acquit
+ti Edat mutlaka "of": accuse someone OF something. Karıştırılanlar: charge someone WITH, blame someone FOR. İsmi accusation (suçlama).
+sc A mechanic in blue overalls pointing in surprise at a sheepish raccoon hugging a heavy car battery in a cluttered garage; playful comic lighting.
+em 🔋
+
+@20 V
+ph /əˈtʃiːv/
+ok ı-ÇİİV
+hk ÇİVİ
+ms ÇİVİ'yi tek vuruşta çakan marangoz kuşu, rekor denemesini BAŞARDI.
+en Many developing countries have achieved remarkable progress in reducing child mortality over the past decades.
+tr Pek çok gelişmekte olan ülke, son on yıllarda çocuk ölümlerini azaltmada kayda değer bir ilerlemeyi başardı.
+sy accomplish ; attain ; reach
+an fail ; miss
+ti İsmi achievement (başarı). achieve + hedef (goal, success, aim). Nesne alır; "succeed IN doing" kalıbıyla karıştırılmasın.
+sc A cheerful woodpecker holding a tiny hammer, driving a shiny nail into a wooden plank in one perfect strike while other birds clap around it; sunny workshop.
+em 🔨
+
+@21 V
+ph /əkˈnɒl.ɪdʒ æz/
+ok ık-NO-lic ez
+hk EK KOLİ
+wk TEKNOLOJİ ; AK NALÇA
+ms EK KOLİ kapıya gelince kadın paketi aldığını kuryeye onaylayıp BİLDİRDİ.
+en Marie Curie is widely acknowledged as one of the most influential scientists of the twentieth century.
+tr Marie Curie, yirminci yüzyılın en etkili bilim insanlarından biri olarak geniş çapta kabul edilir.
+sy recognize ; accept ; admit
+an deny ; ignore
+ti "be acknowledged as" (… olarak kabul edilmek) kalıbı çok sık. "acknowledge receipt of" = alındığını bildirmek. İsmi acknowledgement (kabul, teşekkür).
+sc A smiling woman at her front door receiving an extra cardboard parcel from a courier and nodding while tapping a tablet to confirm delivery; bright porch with potted plants.
+em 📦
+
+@22 A
+ph /əˈkweɪn.tɪd wɪð/
+ok ı-KUEYN-tıd vid
+hk KOYUN
+ms KOYUN, çobanın ıslığına öyle AŞİNA ki daha ilk notada koşarak geldi.
+en Medical students must become acquainted with hospital procedures before they begin working with real patients.
+tr Tıp öğrencileri, gerçek hastalarla çalışmaya başlamadan önce hastane prosedürlerine aşina olmalıdır.
+sy aware of ; conversant with
+an unfamiliar with ; ignorant of
+ti Edat "with": be / get acquainted WITH. Eş anlamlısı "familiar with". İsmi acquaintance = tanıdık; aşinalık.
+sc A fluffy white sheep running happily across a green hillside toward a young shepherd who is whistling, the sheep clearly recognizing him; soft golden-hour light.
+em 🐑
+
+@23 V
+ph /əˈkwaɪər/
+ok ı-KUAY-ır
+hk KUYU
+ms KUYU'dan dedesinin sandığını çıkaran çocuk koca bir miras EDİNDİ.
+en Children acquire their first language naturally, without formal instruction, simply by being exposed to it.
+tr Çocuklar ilk dillerini resmi bir eğitim almadan, yalnızca ona maruz kalarak doğal yoldan edinirler.
+sy gain ; get
+an lose ; forfeit
+ti "acquire a language / skill / habit" kalıpları sık. İsmi acquisition (edinim): "language acquisition". Sıfatı acquired: "acquired immunity" (kazanılmış bağışıklık).
+sc A boy pulling a rope at an old stone well, lifting up a glowing antique treasure chest full of gold coins, his eyes wide with joy; quiet countryside courtyard.
+em 🪣
+
+@24 N
+ph /ˌæk.wɪˈzɪʃ.ən/
+ok ek-vi-Zİ-şın
+hk EK VİZE
+ms EK VİZE alan gezgin, gittiği ülkede yeni bir dilin EDİNİMİNE hemen başladı.
+en Second language acquisition is easier for young children than for adults, according to many linguistic studies.
+tr Birçok dilbilim araştırmasına göre ikinci dil edinimi küçük çocuklar için yetişkinlere göre daha kolaydır.
+sy attainment ; gaining ; purchase
+an loss
+ti "language acquisition" en sık kalıptır. Ekonomide acquisition = (şirket) satın alma: mergers and acquisitions. Fiili acquire.
+sx -sition → isim (acquisition: edinim) | acquire → fiil (edinmek)
+sc A young traveler holding a passport with a fresh colorful stamp, sitting in a foreign café while little floating picture icons of fruit, a train and a sun circle around her head.
+em 🛂
+
+@25 N
+ph /ækˈtɪv.ə.ti/
+ok ek-Tİ-vı-ti
+hk AK TİFTİK
+ms AK TİFTİK keçisi sabahtan akşama durmadan zıplayıp FAALİYET gösterdi.
+en Regular physical activity reduces the risk of heart disease, diabetes and several types of cancer.
+tr Düzenli fiziksel aktivite kalp hastalığı, diyabet ve çeşitli kanser türleri riskini azaltır.
+sy action ; operation ; pursuit
+an inactivity ; idleness
+ti "physical activity", "human activity" kalıpları çok sık. Türevler: activist (aktivist), active, activate. Çoğulu activities.
+sc A fluffy white Angora goat with long silky curls energetically jumping, climbing rocks and skipping across a sunny mountain meadow, full of motion.
+em 🐐
+
+@26 V
+ph /əˈdæpt/
+ok ı-DEPT
+hk ADAPTÖR
+ms ADAPTÖR'ü takınca yabancı fiş prize anında UYDU.
+en Many species are struggling to adapt to rapid changes in temperature caused by global warming.
+tr Pek çok tür, küresel ısınmanın neden olduğu hızlı sıcaklık değişimlerine uyum sağlamakta zorlanıyor.
+sy modify ; accommodate
+an resist
+ti adapt TO (uyum sağlamak), adapt FOR (uyarlamak: a novel adapted for film). adapt ↔ adopt (benimsemek) ↔ adept (usta) sık karıştırılır! İsmi adaptation.
+sc A small cartoon robot happily plugging a chunky travel adapter into a wall socket, its lamp lighting up instantly; tidy hotel room, warm light.
+em 🔌
+
+@27 N
+ph /ˈæd.ɪkt/
+ok E-dikt
+hk DİKİT
+ms DİKİT gibi çay ocağının önüne çakılıp kalan amca tam bir çay TİRYAKİSİ.
+en Former addicts often need long-term social support to avoid returning to their old harmful habits.
+tr Eski bağımlılar, eski zararlı alışkanlıklarına geri dönmemek için çoğu zaman uzun süreli sosyal desteğe ihtiyaç duyar.
+sy fan ; devotee ; user
+ti İsim (bağımlı kişi): a coffee addict. Sıfatı addicted TO: be addicted to gambling. İsmi addiction (bağımlılık). PDF: drug addict = uyuşturucu bağımlısı.
+sc A sleepy cartoon man standing perfectly still like a rock pillar next to a steaming tea samovar, eyes glued to his tea glass, a tiny stalagmite growing at his feet; cozy café.
+em ☕
+
+@28 N
+ph /əˈdɪk.ʃən tuː/
+ok ı-DİK-şın tu
+hk DİKİŞ
+ms DİKİŞ makinesine BAĞIMLI teyze, gece yarısı bile pedala basmadan duramıyor.
+en Experts warn that addiction to social media can seriously harm teenagers' sleep and academic performance.
+tr Uzmanlar, sosyal medya bağımlılığının gençlerin uykusuna ve akademik başarısına ciddi zarar verebileceği konusunda uyarıyor.
+sy dependence on ; craving for ; habit
+ti Edat "to": addiction TO something. addictive (bağımlılık yapan) ile addicted (bağımlı) karıştırılır. Kişi: addict.
+sx -tion → isim (addiction: bağımlılık) | addict → bağımlı kişi | addictive → bağımlılık yapan
+sc An elderly woman in pajamas sewing at an old sewing machine at midnight, surrounded by towering piles of colorful fabric, unable to stop; moonlight through the window, cozy lamp.
+em 🧵
+
+@29 N
+ph /əˈdɪʃ.ən/
+ok ı-Dİ-şın
+hk DİŞ
+ms DİŞ eksik mi? Dişçi, timsahın sırıtışına parlak bir İLAVE diş taktı.
+en In addition to reducing stress, regular exercise improves memory and the quality of sleep.
+tr Düzenli egzersiz, stresi azaltmanın yanı sıra hafızayı ve uyku kalitesini de iyileştirir.
+sy supplement ; extra ; increase
+an subtraction ; removal
+ti "in addition to + isim / -ing" (…e ek olarak) YDS'nin en sık kalıplarından! "In addition," tek başına = additionally. Sıfatı additional.
+sx -tion → isim (addition: ilave) | additional → sıfat | additionally → zarf
+sc A friendly dentist placing one shiny new tooth into the wide grin of a happy cartoon crocodile sitting in a dental chair; bright clean clinic.
+em 🦷
+
+@30 D
+ph /əˈdɪʃ.ən.əl.i/
+ok ı-Dİ-şı-nı-li
+hk DİŞ
+ms DİŞ fırçasını aldı, AYRICA kocaman bir diş ipini de sepete attı.
+en Additionally, the study found that people who slept less than six hours were more likely to gain weight.
+tr Ayrıca çalışma, altı saatten az uyuyan kişilerin kilo alma olasılığının daha yüksek olduğunu ortaya koydu.
+sy besides ; also ; in addition
+ti Cümle başında virgülle gelir: "Additionally, ..." furthermore / moreover / in addition ile aynı işlevdedir (ekleme); however / nevertheless (zıtlık) ile karıştırma.
+sx -ally → zarf (additionally: ayrıca) | addition → isim | additional → sıfat
+sc A little beaver at a shop counter holding a toothbrush in one paw and proudly adding a giant roll of dental floss to its shopping basket; bright pastel store.
+em ➕
